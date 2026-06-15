@@ -155,7 +155,7 @@
     "release": "aegir release"
   },
   "dependencies": {
-    "@libp2p/crypto": "^5.0.0",
+    "@libp2p/crypto": "5.0.8",
     "@libp2p/interface": "^2.0.0",
     "@libp2p/peer-id": "^5.0.0",
     "@noble/ciphers": "^0.6.0",
